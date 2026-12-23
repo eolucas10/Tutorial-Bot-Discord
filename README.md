@@ -37,7 +37,7 @@ Site: https://loritta.website/
 Lista de comandos: https://loritta.website/commands
 Suporte: https://loritta.website/br/support
 
-# 📌 Créditos: MrPowerGamerBR, sendo o principal criador da loritta
+# 📌 Créditos: MrPowerGamerBR,  o principal criador da loritta
 
 # Uma observação importante: em maio de 2026, o projeto oficial da Loritta passou a ser fechado (closed source).
 
