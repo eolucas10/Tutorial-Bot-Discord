@@ -35,7 +35,7 @@ O prefixo tradicional é +, mas também existem comandos com /.
 
 Site: https://loritta.website/
 Lista de comandos: https://loritta.website/commands
-Suporte: https://loritta.website/support
+Suporte: https://loritta.website/br/supportt
 
 # 📌 Créditos: MrPowerGamerBR, sendo o principal criador da loritta
 
