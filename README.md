@@ -1,4 +1,4 @@
-# Tutorial-Bot-Discord
+# Tutorial-Bot-Discord Loritta
 Loritta Bot-Discord
 
 A Loritta é um bot brasileiro multifuncional desenvolvido para Discord, com o objetivo de tornar os servidores mais organizados, interativos e divertidos.
