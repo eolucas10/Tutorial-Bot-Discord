@@ -9,7 +9,7 @@ A Loritta é um bot brasileiro multifuncional desenvolvido para Discord, com o o
 
 Moderação: ferramentas para ajudar a manter o servidor organizado.
 
-Entretenimento: comandos de diversão, memes e interações. como /ship aonde você pode fingir um tipo de "casamento" fake só pra diverção.
+Entretenimento: comandos de diversão, memes e interações. Como /ship aonde você pode fingir um tipo de "casamento" fake só pra diverção.
 
 Sistema de XP: permite que os membros ganhem experiência. Como funciona o sistema de XP? Quando um membro participa do servidor, ele pode receber pontos de experiência (XP).
 Esses pontos são acumulados e utilizados para determinar o nível (Level) do usuário.
